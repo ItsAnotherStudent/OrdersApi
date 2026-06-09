@@ -1,0 +1,19 @@
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.cache
+*.log
+
+# Local runtime/cache folders
+.dotnet_home/
+.nuget/
+.appdata/
+.localappdata/
+.docker/
+
+# OS files
+Thumbs.db
+desktop.ini
